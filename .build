@@ -2,6 +2,7 @@
 Mix.Tasks.Gh.Docs.html
 Mix.Tasks.Nostrum.UpdateApiFunctions.html
 Nostrum.Api.ApplicationCommand.html
+Nostrum.Api.ApplicationEmoji.html
 Nostrum.Api.AutoModeration.html
 Nostrum.Api.Channel.html
 Nostrum.Api.Guild.html
@@ -127,6 +128,7 @@ Nostrum.Struct.Event.SpeakingUpdate.html
 Nostrum.Struct.Event.ThreadListSync.html
 Nostrum.Struct.Event.ThreadMembersUpdate.html
 Nostrum.Struct.Event.TypingStart.html
+Nostrum.Struct.Event.VoiceChannelStatusUpdate.html
 Nostrum.Struct.Event.VoiceReady.html
 Nostrum.Struct.Event.VoiceServerUpdate.html
 Nostrum.Struct.Event.VoiceState.html
@@ -197,8 +199,8 @@ dist/lato-latin-700-normal-2XVSBPG4.woff2
 dist/lato-latin-ext-400-normal-N27NCBWW.woff2
 dist/lato-latin-ext-700-normal-Q2L5DVMW.woff2
 dist/remixicon-NKANDIL5.woff2
-dist/search_data-27746026.js
-dist/sidebar_items-9C04273F.js
+dist/search_data-35F94F35.js
+dist/sidebar_items-DDD1D97E.js
 event_handling.html
 gateway_compression.html
 gateway_intents.html
